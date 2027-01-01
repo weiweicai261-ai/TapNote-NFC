@@ -1,0 +1,406 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AB0000000000000000000001 /* TapNoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001 /* TapNoteApp.swift */; };
+		AB0000000000000000000002 /* NFCService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000002 /* NFCService.swift */; };
+		AB0000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000003 /* Models.swift */; };
+		AB0000000000000000000004 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000004 /* LibraryView.swift */; };
+		AB0000000000000000000005 /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000005 /* ToolsView.swift */; };
+		AB0000000000000000000006 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* Design.swift */; };
+		AB0000000000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000007 /* Assets.xcassets */; };
+		AB000000000000000000000A /* CoreNFC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000A /* CoreNFC.framework */; };
+		AB000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000C /* PrivacyInfo.xcprivacy */; };
+		AB000000000000000000000D /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000D /* AboutView.swift */; };
+		AB000000000000000000000E /* ReaderGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000E /* ReaderGuide.swift */; };
+		AB000000000000000000000F /* ReaderPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000F /* ReaderPhoto.swift */; };
+		AB0000000000000000000010 /* TapNoteUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000010 /* TapNoteUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BC0000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AE0000000000000000000002 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AE0000000000000000000001;
+			remoteInfo = TapNote;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000001 /* TapNoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapNoteApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000002 /* NFCService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCService.swift; sourceTree = "<group>"; };
+		AA0000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AA0000000000000000000004 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000005 /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000006 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		AA0000000000000000000007 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000009 /* TapNote.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TapNote.entitlements; sourceTree = "<group>"; };
+		AA000000000000000000000A /* CoreNFC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreNFC.framework; path = System/Library/Frameworks/CoreNFC.framework; sourceTree = SDKROOT; };
+		AA000000000000000000000B /* TapNote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapNote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000000000000000000000C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		AA000000000000000000000D /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		AA000000000000000000000E /* ReaderGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderGuide.swift; sourceTree = "<group>"; };
+		AA000000000000000000000F /* ReaderPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderPhoto.swift; sourceTree = "<group>"; };
+		AA0000000000000000000010 /* TapNoteUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapNoteUITests.swift; sourceTree = "<group>"; };
+		AA0000000000000000000011 /* TapNoteUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TapNoteUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC0000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB000000000000000000000A /* CoreNFC.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AD0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AD0000000000000000000002 /* TapNote */,
+				AD0000000000000000000005 /* Tests */,
+				AD0000000000000000000004 /* Frameworks */,
+				AD0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AD0000000000000000000002 /* TapNote */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000001 /* TapNoteApp.swift */,
+				AA0000000000000000000002 /* NFCService.swift */,
+				AA0000000000000000000003 /* Models.swift */,
+				AA0000000000000000000004 /* LibraryView.swift */,
+				AA0000000000000000000005 /* ToolsView.swift */,
+				AA0000000000000000000006 /* Design.swift */,
+				AA000000000000000000000D /* AboutView.swift */,
+				AA000000000000000000000E /* ReaderGuide.swift */,
+				AA000000000000000000000F /* ReaderPhoto.swift */,
+				AA0000000000000000000007 /* Assets.xcassets */,
+				AA0000000000000000000008 /* Info.plist */,
+				AA0000000000000000000009 /* TapNote.entitlements */,
+				AA000000000000000000000C /* PrivacyInfo.xcprivacy */,
+			);
+			path = TapNote;
+			sourceTree = "<group>";
+		};
+		AD0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000011 /* TapNoteUITests.xctest */,
+				AA000000000000000000000B /* TapNote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD0000000000000000000004 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000000A /* CoreNFC.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AD0000000000000000000005 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000010 /* TapNoteUITests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AE0000000000000000000001 /* TapNote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF0000000000000000000002 /* Build configuration list for PBXNativeTarget "TapNote" */;
+			buildPhases = (
+				AC0000000000000000000001 /* Sources */,
+				AC0000000000000000000002 /* Frameworks */,
+				AC0000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TapNote;
+			productName = TapNote;
+			productReference = AA000000000000000000000B /* TapNote.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AE0000000000000000000003 /* TapNoteUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF0000000000000000000003 /* Build configuration list for PBXNativeTarget "TapNoteUITests" */;
+			buildPhases = (
+				AC0000000000000000000004 /* Sources */,
+				AC0000000000000000000005 /* Frameworks */,
+				AC0000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BD0000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = TapNoteUITests;
+			productName = TapNoteUITests;
+			productReference = AA0000000000000000000011 /* TapNoteUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AE0000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AE0000000000000000000003 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = AE0000000000000000000001;
+					};
+					AE0000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = AF0000000000000000000001 /* Build configuration list for PBXProject "TapNote" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = AD0000000000000000000001;
+			productRefGroup = AD0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AE0000000000000000000001 /* TapNote */,
+				AE0000000000000000000003 /* TapNoteUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB0000000000000000000007 /* Assets.xcassets in Resources */,
+				AB000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB0000000000000000000001 /* TapNoteApp.swift in Sources */,
+				AB0000000000000000000002 /* NFCService.swift in Sources */,
+				AB0000000000000000000003 /* Models.swift in Sources */,
+				AB0000000000000000000004 /* LibraryView.swift in Sources */,
+				AB0000000000000000000005 /* ToolsView.swift in Sources */,
+				AB000000000000000000000D /* AboutView.swift in Sources */,
+				AB000000000000000000000E /* ReaderGuide.swift in Sources */,
+				AB000000000000000000000F /* ReaderPhoto.swift in Sources */,
+				AB0000000000000000000006 /* Design.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB0000000000000000000010 /* TapNoteUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BD0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AE0000000000000000000001 /* TapNote */;
+			targetProxy = BC0000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BA0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BA0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BA0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TapNote/TapNote.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TapNote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tapnote.localapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BA0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TapNote/TapNote.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TapNote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tapnote.localapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BA0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tapnote.localapp.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TapNote;
+			};
+			name = Debug;
+		};
+		BA0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tapnote.localapp.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TapNote;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF0000000000000000000001 /* Build configuration list for PBXProject "TapNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0000000000000000000001 /* Debug */,
+				BA0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF0000000000000000000002 /* Build configuration list for PBXNativeTarget "TapNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0000000000000000000003 /* Debug */,
+				BA0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF0000000000000000000003 /* Build configuration list for PBXNativeTarget "TapNoteUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0000000000000000000005 /* Debug */,
+				BA0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AE0000000000000000000002 /* Project object */;
+}
